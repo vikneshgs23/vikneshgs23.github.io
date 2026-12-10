@@ -191,14 +191,14 @@ footer a{text-underline-offset:.2em}
       <div class="section-head"><h2>About</h2></div>
       <div class="about">
         <div>
-          <p>I started in manual testing on web and mobile projects at an early-stage startup. After automation training at QSpiders, I built two frameworks to practice what I learned, one in Java and one in JavaScript, and then two API testing projects: one with Postman, Newman and REST Assured on Restful-Booker, and one with REST Assured and GitHub Actions on Trello.</p>
+          <p>I started in manual testing on web and mobile projects at an early-stage startup. After automation training at QSpiders, I built two frameworks to practice what I learned, one in Java and one in JavaScript, and then three API-focused projects: Restful-Booker with Postman, Newman and REST Assured, Trello with REST Assured and daily GitHub Actions runs, and ParaBank, a Selenium + REST Assured framework with hybrid UI and API tests.</p>
           <p>I care about tests that are easy to read, easy to maintain, and fast enough to run on every change. I’m looking for a QA Automation or SDET role where I can keep growing that skill.</p>
         </div>
         <div class="facts">
           <div class="fact"><strong>ISTQB CTFL certified</strong><span>Foundation Level, <a class="repo" href="https://drive.google.com/file/d/1ECh4nv7LeVLXmuitn7aEr0BI2p7vVKG-/view?usp=drive_link" target="_blank" rel="noopener noreferrer">view certificate</a></span></div>
           <div class="fact"><strong>Manual testing background</strong><span>Emblock Tech, 3-4 web and mobile projects</span></div>
           <div class="fact"><strong>Automation training</strong><span>QSpiders, certificate awarded</span></div>
-          <div class="fact"><strong>API testing with Postman and REST Assured</strong><span>34 test cases designed, 32 automated, 2 real defects documented</span></div>
+          <div class="fact"><strong>API testing with Postman and REST Assured</strong><span>34 test cases designed and automated, 2 real defects documented</span></div>
           <div class="fact"><strong>Chennai, India</strong><span>Available for immediate joining</span></div>
         </div>
       </div>
@@ -209,9 +209,31 @@ footer a{text-underline-offset:.2em}
     <div class="wrap">
       <div class="section-head">
         <h2>Projects</h2>
-        <p>The same application, automated in two stacks, so you can compare how I structure tests in each. Two more projects cover API testing.</p>
+        <p>My most complete project combines UI and API tests in one framework. After it, the same application automated in two stacks, then two projects on API testing.</p>
       </div>
       <div class="projects">
+
+        <article class="project project-full">
+          <h3>ParaBank UI + API automation framework</h3>
+          <p class="sub">ParaBank demo banking app, Java, Selenium, REST Assured and TestNG</p>
+          <ul>
+            <li>UI and API tests across registration, login and logout, accounts, fund transfers, bill pay and transaction search</li>
+            <li>Hybrid tests where the UI and API verify each other: UI balances match the API, a UI transfer is confirmed through the API, an API-created account appears in the UI, and a UI bill payment appears in the API transactions</li>
+            <li>Every test registers its own user with generated data, so tests never depend on existing records; balances are compared as BigDecimal</li>
+            <li>Page Object Model with a shared navigation component, explicit waits only (no implicit waits, no Thread.sleep) and a thread-safe driver</li>
+            <li>CI builds ParaBank from source in Docker and runs the full suite against it, because the public demo can return server errors; the Extent report with failure screenshots is published to GitHub Pages</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Java 17</span><span class="chip">Selenium 4</span><span class="chip">REST Assured</span><span class="chip">TestNG</span><span class="chip">Maven</span><span class="chip">Extent Reports</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span>
+          </div>
+          <div class="links">
+            <a class="repo" href="https://github.com/vikneshgs23/parabank-ui-api-automation-framework" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+            <a class="repo" href="https://vikneshgs23.github.io/parabank-ui-api-automation-framework/" target="_blank" rel="noopener noreferrer">View live report</a>
+            <a class="ci-badge" href="https://github.com/vikneshgs23/parabank-ui-api-automation-framework/actions/workflows/regression.yml" target="_blank" rel="noopener noreferrer" aria-label="ParaBank project CI runs on GitHub Actions">
+              <img src="https://github.com/vikneshgs23/parabank-ui-api-automation-framework/actions/workflows/regression.yml/badge.svg" alt="ParaBank project CI status" height="20" loading="lazy">
+            </a>
+          </div>
+        </article>
 
         <article class="project">
           <h3>Selenium + TestNG framework</h3>
@@ -270,7 +292,7 @@ footer a{text-underline-offset:.2em}
             <li>Scripted Postman assertions with token and booking ID chaining</li>
             <li>Collection and environment versioned in the repo; command-line runs with Newman</li>
             <li>Newman HTML report published live on GitHub Pages</li>
-            <li>32 test cases automated in Java with REST Assured and TestNG: ping, auth, create booking, get booking and get booking IDs</li>
+            <li>All 34 test cases automated in Java with REST Assured and TestNG: ping, auth, create booking, get booking and get booking IDs</li>
             <li>POJO classes model the request and response payloads</li>
             <li>Real defects found and documented as tests, such as checkout before check-in accepted and a non-numeric price stored as null</li>
           </ul>
@@ -329,7 +351,7 @@ footer a{text-underline-offset:.2em}
             <p class="org">QSpiders, certificate awarded</p>
             <ul>
               <li>Trained in Java, Selenium WebDriver and TestNG</li>
-              <li>Designed 10 Trello test cases and automated 6 UI flows (login, board and list management) in a Selenium + TestNG framework using Page Object Model and Excel/properties-driven data</li>
+              <li>Built a Selenium + TestNG automation framework with 15 test cases on Trello, using Page Object Model and Excel/properties-driven data</li>
             </ul>
           </div>
         </article>
@@ -368,8 +390,8 @@ footer a{text-underline-offset:.2em}
       <div class="skills">
         <div class="group"><h3>Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip">JavaScript</span><span class="chip">SQL</span></div></div>
         <div class="group"><h3>UI automation</h3><div class="chips"><span class="chip">Selenium WebDriver 4</span><span class="chip">Playwright</span><span class="chip">TestNG</span><span class="chip">Page Object Model</span></div></div>
-        <div class="group"><h3>API testing</h3><div class="chips"><span class="chip">Postman</span><span class="chip">Newman</span><span class="chip">REST Assured</span><span class="chip">API test design</span></div></div>
-        <div class="group"><h3>Build, CI and reporting</h3><div class="chips"><span class="chip">Maven</span><span class="chip">Git</span><span class="chip">GitHub Actions</span><span class="chip">GitHub Pages</span><span class="chip">ExtentReports</span><span class="chip">Playwright HTML report</span><span class="chip">Newman HTML report</span></div></div>
+        <div class="group"><h3>API testing</h3><div class="chips"><span class="chip">Postman</span><span class="chip">Newman</span><span class="chip">REST Assured</span><span class="chip">API test design</span><span class="chip">Hybrid UI + API testing</span></div></div>
+        <div class="group"><h3>Build, CI and reporting</h3><div class="chips"><span class="chip">Maven</span><span class="chip">Docker</span><span class="chip">Git</span><span class="chip">GitHub Actions</span><span class="chip">GitHub Pages</span><span class="chip">ExtentReports</span><span class="chip">Playwright HTML report</span><span class="chip">Newman HTML report</span></div></div>
         <div class="group"><h3>Manual testing</h3><div class="chips"><span class="chip">Functional</span><span class="chip">Regression</span><span class="chip">Smoke and sanity</span><span class="chip">Cross-browser</span><span class="chip">Test case design</span><span class="chip">Traceability matrix</span></div></div>
         <div class="group"><h3>Process and tools</h3><div class="chips"><span class="chip">Jira</span><span class="chip">Agile</span><span class="chip">SDLC and STLC</span><span class="chip">Defect life cycle</span><span class="chip">Data-driven testing</span></div></div>
       </div>
